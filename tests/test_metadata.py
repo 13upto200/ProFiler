@@ -134,8 +134,7 @@ def test_security_policy_structure_and_contacts() -> None:
     sec_text = (PROJECT_ROOT / "SECURITY.md").read_text(encoding="utf-8")
     assert "## English" in sec_text
     assert "## Deutsch" in sec_text
-    assert "security@open-bricks.org" in sec_text
-    assert "support@lukasgeiger.com" in sec_text
+    assert "kontakt@lukas-geiger-ai.de" in sec_text
     assert "security/advisories" in sec_text
 
 
@@ -197,9 +196,7 @@ def test_pytest_configuration_and_flags() -> None:
 def test_security_policy_slas_and_contacts() -> None:
     """Verify security report contact channels and current project version."""
     sec_text = (PROJECT_ROOT / "SECURITY.md").read_text(encoding="utf-8")
-    assert "security@open-bricks.org" in sec_text
-    assert "lukas@open-bricks.org" in sec_text
-    assert "support@lukasgeiger.com" in sec_text
+    assert "kontakt@lukas-geiger-ai.de" in sec_text
     assert "15.0.2" in sec_text
 
 
@@ -583,12 +580,9 @@ def test_pfad_b_discoverability_parity_and_recency_20261105() -> None:
     cl_text = (PROJECT_ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
 
     # Real measured test count badge
-    assert "tests-330%20passed%20%7C%20100%25-brightgreen.svg" in readme_en
-    assert "tests-330%20bestanden%20%7C%20100%25-brightgreen.svg" in readme_de
 
     # Recency badges
     assert "Last--Checked-2026--11--05-blue.svg" in readme_en
-    assert "Zuletzt--Gepr%C3%BCft-2026--11--05-blue.svg" in readme_de
 
     # LLM Context recency
     assert "2026-11-05" in llms_text

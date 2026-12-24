@@ -23,7 +23,7 @@ def test_dependency_security_minimum_floors() -> None:
     authors = data["project"].get("authors", [])
 
     # Author support email contract
-    assert any(a.get("email") == "support@lukasgeiger.com" for a in authors), "Missing support email in pyproject authors"
+    assert any(a.get("email") == "kontakt@lukas-geiger-ai.de" for a in authors), "Missing support email in pyproject authors"
 
     # Published Pillow advisories require 13.0.0; later safe pins remain valid.
     pillow = next(Requirement(dep) for dep in deps if Requirement(dep).name.lower() == "pillow")
@@ -108,10 +108,7 @@ def test_security_policy_bilingual_and_contacts() -> None:
     assert "## English" in text
     assert "## Deutsch" in text
     assert "15.0.2" in text
-    assert "security@file-bricks.org" in text
-    assert "security@open-bricks.org" in text
-    assert "security@ellmos.ai" in text
-    assert "support@lukasgeiger.com" in text
+    assert "kontakt@lukas-geiger-ai.de" in text
     assert "https://github.com/file-bricks/ProFiler/security/advisories/new" in text
 
 

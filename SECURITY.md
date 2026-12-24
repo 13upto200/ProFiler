@@ -13,11 +13,7 @@ Please report suspected vulnerabilities privately through [GitHub Security Advis
 
 No response, triage, or remediation deadline is promised. Work depends on reproducibility, impact, and maintainer availability. Reports are reviewed for this source project; this policy does not create a support commitment for a particular release or deployment.
 
-- `security@file-bricks.org`
-- `security@open-bricks.org`
-- `lukas@open-bricks.org`
-- `security@ellmos.ai`
-- `support@lukasgeiger.com`
+- `kontakt@lukas-geiger-ai.de`
 
 ### Scope and limits
 
@@ -42,11 +38,7 @@ Bitte melden Sie vermutete Sicherheitslücken vertraulich über [GitHub Security
 
 Es werden keine Antwort-, Triage- oder Behebungsfristen zugesagt. Die Bearbeitung hängt von Reproduzierbarkeit, Auswirkungen und verfügbarer Maintainer-Zeit ab. Meldungen beziehen sich auf dieses Quellcodeprojekt; diese Richtlinie begründet keine Supportzusage für eine bestimmte Version oder Bereitstellung.
 
-- `security@file-bricks.org`
-- `security@open-bricks.org`
-- `lukas@open-bricks.org`
-- `security@ellmos.ai`
-- `support@lukasgeiger.com`
+- `kontakt@lukas-geiger-ai.de`
 
 ### Umfang und Grenzen
 

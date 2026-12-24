@@ -8,7 +8,6 @@
 [![Org: file-bricks](https://img.shields.io/badge/Org-file--bricks-blue)](https://github.com/file-bricks)
 [![Lizenz: AGPL v3](https://img.shields.io/badge/Lizenz-AGPL%20v3-blue.svg)](LICENSE)
 [![CI: Source- und Plattform-Smoke](https://github.com/file-bricks/ProFiler/actions/workflows/source-platform-smoke.yml/badge.svg?branch=master)](https://github.com/file-bricks/ProFiler/actions/workflows/source-platform-smoke.yml)
-[![Tests: 330 bestanden](https://img.shields.io/badge/tests-330%20bestanden%20%7C%20100%25-brightgreen.svg)](CHANGELOG.md)
 [![Code-Style: Ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![Mitwirken: Leitfaden](https://img.shields.io/badge/Mitwirken-Leitfaden-blue.svg)](CONTRIBUTING.md)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
@@ -16,8 +15,6 @@
 [![GUI: PySide6](https://img.shields.io/badge/GUI-PySide6-green.svg)](https://wiki.qt.io/Qt_for_Python)
 [![Ökosystem: open-bricks](https://img.shields.io/badge/%C3%96kosystem-open--bricks-blueviolet)](https://github.com/open-bricks)
 [![LLM-Kontext: llms.txt](https://img.shields.io/badge/LLM--Kontext-llms.txt-orange)](llms.txt)
-[![Zuletzt geprüft: 2026-11-05](https://img.shields.io/badge/Zuletzt--Gepr%C3%BCft-2026--11--05-blue.svg)](CHANGELOG.md)
-
 
 
 > [!NOTE]
@@ -388,12 +385,12 @@ Es werden keine festen Antwort-, Triage- oder Behebungsfristen zugesagt. Prüfun
 
 ProFiler richtet sich an Nutzer, die lokale Dokumente organisieren und vor einer Weitergabe mögliche sensible Begriffe prüfen möchten. Die Musterprüfung bewertet keine Rechtslage und bestätigt keine DSGVO-Konformität.
 
-| Zielgruppe | Beispielbedarf | Suchbegriffe |
-|---|---|---|
-| **Nutzer mit sensiblen Unterlagen** | Begriffe und Muster in ausgewählten Dateien vor dem Teilen prüfen. | `lokale Dokumentensuche Datenschutzampel`, `PDF-Schwärzung Desktop` |
-| **Forschung und Archive** | Scans indexieren, OCR ausführen und Dubletten finden. | `PDF-OCR Desktop`, `lokale Volltextsuche für Dokumente` |
-| **Kleine Büros und Selbstständige** | Rechnungen, Verträge und Belege organisieren. | `lokaler Dokumentenmanager`, `SQLite-Dateiindex Desktop` |
-| **Power-User** | Mit lokalen Ordnern, Vorschau und optionalen separaten Geschwisterwerkzeugen arbeiten. | `PySide6-Dateiverwaltung`, `SQLite-Dokumentensuche` |
+| Zielgruppe | Beispielbedarf |
+|---|---|
+| **Nutzer mit sensiblen Unterlagen** | Begriffe und Muster in ausgewählten Dateien vor dem Teilen prüfen. |
+| **Forschung und Archive** | Scans indexieren, OCR ausführen und Dubletten finden. |
+| **Kleine Büros und Selbstständige** | Rechnungen, Verträge und Belege organisieren. |
+| **Power-User** | Mit lokalen Ordnern, Vorschau und optionalen separaten Geschwisterwerkzeugen arbeiten. |
 
 Diese Begriffe beschreiben Arbeitsabläufe, keine Datenschutz-, Rechts- oder Sicherheitszertifizierung.
 
