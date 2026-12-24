@@ -11,7 +11,7 @@ requires-python = ">=3.11"
 license = "AGPL-3.0-or-later"
 license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_LICENSES.md", "THIRD_PARTY_LICENSES.txt"]
 authors = [
-    {name = "file-bricks Contributors", email = "support@lukasgeiger.com"}
+    {name = "file-bricks Contributors", email = "kontakt@lukas-geiger-ai.de"}
 ]
 keywords = [
     "desktop-app",
